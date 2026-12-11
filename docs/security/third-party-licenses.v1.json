@@ -1,7 +1,7 @@
 {
   "contractVersion": 1,
   "generatedFrom": "installed frozen pnpm dependency manifests",
-  "inventorySha256": "ac61f0d3ad4078ffbbfbfdf8c6320e7bd57a8efbc5e4f2d55428ed62ff372395",
+  "inventorySha256": "4686ff5461bbf38ce9ae69a6f57f1aea7783b732f7cd65e10160bb48dadff468",
   "licenseCounts": {
     "0BSD": 1,
     "Apache-2.0": 29,
@@ -17,7 +17,7 @@
     "Python-2.0": 1,
     "Unlicense": 1
   },
-  "lockfileSha256": "973da90a786cd04485f8b33b2c305bde86e38e692421b46d3c5f40cafb41701f",
+  "lockfileSha256": "210106c799f335e4d5b0a0316183b12380b9ef0f6d70004fd94533619d13b697",
   "packageCount": 456,
   "packages": [
     {
@@ -753,7 +753,7 @@
     {
       "license": "MIT",
       "name": "cross-spawn",
-      "version": "7.0.6"
+      "version": "7.1.2"
     },
     {
       "license": "MIT",
