@@ -18,3 +18,6 @@ overrides:
   "undici": "^7.30.1"
   "source-map-js": "^1.2.2"
   "vite": "7.3.7"
+  # GHSA-ghv9-86vm-4v8m (critical), GHSA-m6qr-m48x-3xhh and GHSA-w3gc-668g-rf8f (high):
+  # eslint pins cross-spawn ^7.0.6 and resolves 7.0.6; 7.1.1+ clears all three.
+  "cross-spawn@>=7.0.0 <7.1.1": "^7.1.1"
