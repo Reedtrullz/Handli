@@ -1,7 +1,7 @@
 {
   "contractVersion": 1,
   "generatedFrom": "installed frozen pnpm dependency manifests",
-  "inventorySha256": "ac61f0d3ad4078ffbbfbfdf8c6320e7bd57a8efbc5e4f2d55428ed62ff372395",
+  "inventorySha256": "fa77d8f651a54c7f638f75a56e33ed8e7f2e1b279a9a844e631d9f32cd4b84ca",
   "licenseCounts": {
     "0BSD": 1,
     "Apache-2.0": 29,
@@ -17,7 +17,7 @@
     "Python-2.0": 1,
     "Unlicense": 1
   },
-  "lockfileSha256": "973da90a786cd04485f8b33b2c305bde86e38e692421b46d3c5f40cafb41701f",
+  "lockfileSha256": "759059f8072bfaf8030d71c54ebc96205eb62948f2f06f0340e20062cc10b9d6",
   "packageCount": 456,
   "packages": [
     {
@@ -1908,12 +1908,12 @@
     {
       "license": "ISC",
       "name": "semver",
-      "version": "6.3.1"
+      "version": "6.3.2"
     },
     {
       "license": "ISC",
       "name": "semver",
-      "version": "7.8.5"
+      "version": "7.8.6"
     },
     {
       "license": "MIT",
